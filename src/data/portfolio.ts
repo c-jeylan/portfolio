@@ -1,5 +1,5 @@
 /**
- * TODO: revisa los textos de "experiencia" y "location", que siguen siendo de ejemplo.
+ * TODO: revisa los textos de "experiencia", que siguen siendo de ejemplo.
  * Este es el único archivo que necesitas editar para personalizar el portfolio.
  */
 
@@ -33,7 +33,7 @@ export const portfolio = {
   name: "Cristian Jeylan",
   initials: "CJ",
   role: "Ingeniero de Software y Desarrollador Frontend Fullstack",
-  location: "Madrid, España · Remoto",
+  location: "Matanzas, Cuba",
   email: "cristianjcg06@gmail.com",
   available: true,
 
